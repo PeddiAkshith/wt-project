@@ -1,0 +1,61 @@
+<html>
+<head>
+<title>Registration Form</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #fff, #e0e0e0);
+}
+h2 { text-align: center; color: #444; }
+table {
+    width: 70%;
+    margin: 20px auto;
+    background: #fff;
+    border-collapse: collapse;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+td { padding: 10px; }
+input, textarea, select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 95%;
+}
+input[type="submit"], input[type="reset"] {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 6px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+input[type="submit"]:hover, input[type="reset"]:hover {
+    background: #ff5722;
+}
+</style>
+</head>
+<body>
+<h2>Online Registration</h2>
+<form>
+<table>
+<tr><td>First Name:</td><td><input type="text" name="fname"></td></tr>
+<tr><td>Last Name:</td><td><input type="text" name="lname"></td></tr>
+<tr><td>Password:</td><td><input type="password" name="pw"></td></tr>
+<tr><td>Confirm Password:</td><td><input type="password" name="cp"></td></tr>
+<tr><td>Gender:</td><td><input type="radio" name="sex">Male <input type="radio" name="sex">Female</td></tr>
+<tr><td>Email:</td><td><input type="text" name="email"></td></tr>
+<tr><td>Phone:</td><td><input type="text" name="phone"></td></tr>
+<tr><td>Address:</td><td><textarea rows="4"></textarea></td></tr>
+<tr>
+    <td colspan="2" align="center">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </td>
+</tr>
+</table>
+</form>
+</body>
+</html>
